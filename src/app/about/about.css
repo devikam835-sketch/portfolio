@@ -1,0 +1,60 @@
+.page-container {
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 30px;
+}
+
+.page-title {
+  text-align: center;
+  font-size: 34px;
+  margin-bottom: 40px;
+  color: #111827;
+}
+
+/* GRID */
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+/* BUBBLE CARD */
+.info-bubble {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 26px;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+  position: relative;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* GLOW BORDER */
+.info-bubble::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  border-radius: 22px;
+  background: linear-gradient(135deg, #2563eb, #60a5fa);
+  z-index: -1;
+  opacity: 0.25;
+}
+
+/* HOVER */
+.info-bubble:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(37, 99, 235, 0.35);
+}
+
+/* SUB HEADINGS (BLUE like Certifications) */
+.info-bubble h3 {
+  color: #2563eb;
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+/* TEXT */
+.info-bubble p {
+  color: #374151;
+  font-size: 15px;
+  line-height: 1.7;
+}

@@ -1,0 +1,72 @@
+/* FLOATING BUBBLES BACKGROUND */
+.floating-bubbles {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.floating-bubbles span {
+  position: absolute;
+  width: 80px;
+  height: 80px;
+  background: rgba(99, 102, 241, 0.18);
+  border-radius: 50%;
+  animation: floatBubble 12s infinite ease-in-out;
+}
+
+/* VARIATIONS */
+.floating-bubbles span:nth-child(1) {
+  left: 10%;
+  top: 70%;
+  width: 60px;
+  height: 60px;
+  animation-duration: 10s;
+}
+
+.floating-bubbles span:nth-child(2) {
+  left: 30%;
+  top: 40%;
+  width: 100px;
+  height: 100px;
+  animation-duration: 14s;
+}
+
+.floating-bubbles span:nth-child(3) {
+  left: 55%;
+  top: 75%;
+  width: 70px;
+  height: 70px;
+  animation-duration: 11s;
+}
+
+.floating-bubbles span:nth-child(4) {
+  left: 75%;
+  top: 30%;
+  width: 120px;
+  height: 120px;
+  animation-duration: 16s;
+}
+
+.floating-bubbles span:nth-child(5) {
+  left: 90%;
+  top: 60%;
+  width: 50px;
+  height: 50px;
+  animation-duration: 9s;
+}
+
+/* ANIMATION */
+@keyframes floatBubble {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-40px); }
+  100% { transform: translateY(0); }
+}
+
+/* ENSURE CONTENT & ARROWS STAY ABOVE BUBBLES */
+.card,
+.page-arrow {
+  position: relative;
+  z-index: 2;
+}

@@ -1,0 +1,265 @@
+/* ===== DARK NIGHT GRADIENT BACKGROUND ===== */
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+  /* Dark bluish-pink night vibe */
+  background: linear-gradient(
+    135deg,
+    #0f172a,   /* deep navy */
+    #1e1b4b,   /* dark indigo */
+    #312e81,   /* blue-purple */
+    #701a75    /* subtle pink-violet */
+  );
+
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+
+
+/* =====================================================
+   GLOBAL RESET
+   ===================================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =====================================================
+   BODY – SAME LOOK EVERYWHERE
+   ===================================================== */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f3f4f6;   /* light grey like screenshot */
+  color: #1f2937;
+  font-size: 18px;            /* 🔥 BIGGER FONT */
+  line-height: 1.9;           /* 🔥 MORE SPACING */
+}
+
+/* =====================================================
+   PAGE CONTAINER (APPLIES TO EVERY PAGE)
+   ===================================================== */
+.card {
+  background: #ffffff;
+  max-width: 1000px;
+  margin: 50px auto;          /* center box */
+  padding: 50px 60px;         /* inner spacing */
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* =====================================================
+   HEADINGS
+   ===================================================== */
+h1 {
+  font-size: 36px;
+  margin-bottom: 24px;
+}
+
+h2 {
+  font-size: 30px;
+  margin-bottom: 22px;
+}
+
+h3 {
+  font-size: 24px;
+  margin-bottom: 18px;
+}
+
+/* =====================================================
+   TEXT
+   ===================================================== */
+p {
+  margin-bottom: 22px;
+}
+
+ul {
+  margin-left: 22px;
+  margin-bottom: 22px;
+}
+
+li {
+  margin-bottom: 12px;
+}
+
+/* =====================================================
+   SECTION SPACING (FOR ALL PAGES)
+   ===================================================== */
+.section {
+  margin-bottom: 50px;
+}
+
+/* =====================================================
+   INNER BOXES (PROJECTS, SKILLS, ETC.)
+   ===================================================== */
+.sub-box {
+  background: #ffffff;
+  padding: 30px 34px;
+  border-radius: 14px;
+  margin-bottom: 30px;
+  box-shadow: 0 8px 22px rgba(0,0,0,0.07);
+}
+
+/* =====================================================
+   TAG / LABEL (MAIN / MINI PROJECT)
+   ===================================================== */
+.project-tag {
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 20px;
+  background: #e0e7ff;
+  color: #1e3a8a;
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+/* =====================================================
+   LINKS
+   ===================================================== */
+a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+/* ===== PAGE NAVIGATION ARROWS ===== */
+.page-arrow {
+  position: fixed;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 40px;
+  color: #6b7280;
+  text-decoration: none;
+  cursor: pointer;
+  z-index: 9999;
+  opacity: 0.6;
+  transition: all 0.3s ease;
+}
+
+.page-arrow:hover {
+  opacity: 1;
+  transform: translateY(-50%) scale(1.2);
+}
+
+/* Left arrow */
+.page-arrow.left {
+  left: 16px;
+}
+
+/* Right arrow */
+.page-arrow.right {
+  right: 16px;
+}
+.page-arrow {
+  position: fixed;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 44px;
+  color: #6b7280;
+  cursor: pointer;
+  z-index: 9999;
+  opacity: 0.6;
+  user-select: none;
+  transition: all 0.25s ease;
+}
+
+.page-arrow:hover {
+  opacity: 1;
+  transform: translateY(-50%) scale(1.2);
+}
+
+.page-arrow.left {
+  left: 16px;
+}
+
+.page-arrow.right {
+  right: 16px;
+}
+.page-arrow {
+  position: fixed;
+  top: 55%;
+  transform: translateY(-50%);
+  font-size: 44px;
+  color: #6b7280;
+  cursor: pointer;
+  z-index: 9999;
+  opacity: 0.6;
+  user-select: none;
+  transition: all 0.25s ease;
+}
+
+.page-arrow:hover {
+  opacity: 1;
+  transform: translateY(-50%) scale(1.2);
+}
+
+.page-arrow.left {
+  left: 18px;
+}
+
+.page-arrow.right {
+  right: 18px;
+}
+/* ===== COMMON PAGE LAYOUT ===== */
+.page-container {
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 40px;
+  background: #ffffff;
+  border-radius: 24px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+}
+
+/* Main page heading (BLACK) */
+.page-title {
+  text-align: center;
+  font-size: 36px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 40px;
+}
+
+/* Grid for cards */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+/* White cards */
+.info-card {
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.info-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 35px rgba(0,0,0,0.15);
+}
+
+/* Card headings (BLUE like Certifications) */
+.info-card h3 {
+  color: #4f46e5;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+/* Card text */
+.info-card p {
+  color: #374151;
+  line-height: 1.6;
+  font-size: 15px;
+}

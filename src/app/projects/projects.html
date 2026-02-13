@@ -1,0 +1,24 @@
+<div class="page-container">
+  <h2 class="page-title">Projects</h2>
+
+  <!-- PROJECT CARDS -->
+  <div class="project-grid">
+    <div
+      class="project-card"
+      *ngFor="let project of projects"
+      (click)="openProject(project)"
+    >
+      <h3>{{ project.title }}</h3>
+      <p>{{ project.short }}</p>
+    </div>
+  </div>
+</div>
+
+<!-- PROJECT MODAL -->
+<div class="modal-overlay" *ngIf="selectedProject">
+  <div class="modal-box">
+    <span class="close-btn" (click)="closeProject()">×</span>
+    <h2>{{ selectedProject.title }}</h2>
+    <p>{{ selectedProject.details }}</p>
+  </div>
+</div>
